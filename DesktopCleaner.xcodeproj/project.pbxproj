@@ -24,7 +24,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		51531CF12FCC331D0009D6BF /* DesktopCleaner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesktopCleaner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51531CF12FCC331D0009D6BF /* 桌面清理大师.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "桌面清理大师.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		51531D012FCC331E0009D6BF /* DesktopCleanerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DesktopCleanerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		51531D0B2FCC331E0009D6BF /* DesktopCleanerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DesktopCleanerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -85,7 +85,7 @@
 		51531CF22FCC331D0009D6BF /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				51531CF12FCC331D0009D6BF /* DesktopCleaner.app */,
+				51531CF12FCC331D0009D6BF /* 桌面清理大师.app */,
 				51531D012FCC331E0009D6BF /* DesktopCleanerTests.xctest */,
 				51531D0B2FCC331E0009D6BF /* DesktopCleanerUITests.xctest */,
 			);
@@ -114,7 +114,7 @@
 			packageProductDependencies = (
 			);
 			productName = DesktopCleaner;
-			productReference = 51531CF12FCC331D0009D6BF /* DesktopCleaner.app */;
+			productReference = 51531CF12FCC331D0009D6BF /* 桌面清理大师.app */;
 			productType = "com.apple.product-type.application";
 		};
 		51531D002FCC331E0009D6BF /* DesktopCleanerTests */ = {
@@ -398,10 +398,10 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LDUUJQQJ73;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = test;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -411,7 +411,7 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.devfixes.DesktopCleaner;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "桌面清理大师";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -431,10 +431,10 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LDUUJQQJ73;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = test;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -444,7 +444,7 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.devfixes.DesktopCleaner;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "桌面清理大师";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
